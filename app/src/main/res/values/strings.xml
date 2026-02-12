@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Terms Learning App</string>
+    <string-array name="subject_domains">
+        <item>IT</item>
+        <item>Медицина</item>
+        <item>Юриспруденция</item>
+    </string-array>
+    <string name="login_welcome_text">
+        Добро пожаловать в <b><font color="#B00020">TermsLearningApp</font></b> — приложение для изучения профессиональных терминов по онтологической модели.\n\nВойдите, пожалуйста, в аккаунт\nили создайте новый:
+    </string>
+    <string name="main_menu_welcome_text">
+        Добро пожаловать в TermsLearningApp — приложение для изучения профессиональных терминов по онтологической модели предметной области.\n\nВаша предметная область:
+    </string>
+</resources>

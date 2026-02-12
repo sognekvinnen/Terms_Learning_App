@@ -1,0 +1,45 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvTerm"
+        android:layout_width="0dp"
+        android:layout_weight="2"
+        android:layout_height="wrap_content"
+        android:text="Термин"
+        android:textSize="16sp"
+        android:textColor="#6B3E2E" />
+
+    <TextView
+        android:id="@+id/tvDifficulty"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:text="Сложность"
+        android:textSize="16sp"
+        android:textColor="#6B3E2E"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:text="Статус"
+        android:textSize="16sp"
+        android:textColor="#6B3E2E"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tvNumber"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:text="Кол-во"
+        android:textSize="16sp"
+        android:textColor="#6B3E2E"
+        android:gravity="center" />
+</LinearLayout>
